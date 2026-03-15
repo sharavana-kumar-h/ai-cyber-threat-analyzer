@@ -1,0 +1,22 @@
+{
+  "case_id": "case-002",
+  "organization": "Acme Manufacturing",
+  "analyst_notes": "Multiple servers reported unusual SMB sessions and remote service creation overnight.",
+  "threat_description": "Several Windows servers show SMB connections, service execution, and mass file rename activity consistent with ransomware staging and lateral movement.",
+  "network_events": [
+    {
+      "timestamp": "2026-03-15T01:08:00Z",
+      "source_ip": "10.10.30.14",
+      "destination_ip": "10.10.30.22",
+      "protocol": "SMB",
+      "destination_port": 445,
+      "action": "allowed",
+      "bytes_sent": 14892,
+      "bytes_received": 3312,
+      "user": "svc-backup",
+      "process_name": "psexec.exe",
+      "event_description": "Remote service execution observed followed by burst SMB writes.",
+      "raw_log": "src=10.10.30.14 dst=10.10.30.22 proto=SMB process=psexec.exe action=service-create"
+    }
+  ]
+}

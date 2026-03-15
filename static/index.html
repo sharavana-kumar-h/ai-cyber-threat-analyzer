@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threat Analyzer</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">AI-Powered Cybersecurity Threat Analyzer</p>
+      <h1>Investigate suspicious activity with a structured multi-agent workflow.</h1>
+      <p class="lede">
+        Paste a threat description and network events, then review classification, mitigation guidance,
+        risk scoring, validation notes, and confidence metrics in one place.
+      </p>
+      <section class="auth-bar">
+        <div class="auth-card">
+          <h2>Analyst Access</h2>
+          <div class="auth-row">
+            <input id="login-username" type="text" placeholder="Username">
+            <input id="login-password" type="password" placeholder="Password">
+            <button id="login-button" type="button">Login</button>
+          </div>
+          <div class="auth-row">
+            <input id="register-full-name" type="text" placeholder="Full name">
+            <input id="register-username" type="text" placeholder="New username">
+            <input id="register-password" type="password" placeholder="New password">
+            <button id="register-button" type="button">Register</button>
+          </div>
+          <div class="auth-row auth-meta">
+            <span id="current-user">Not signed in</span>
+            <button id="logout-button" type="button">Logout</button>
+          </div>
+        </div>
+      </section>
+      <div class="token-row">
+        <label for="api-token">API Token</label>
+        <input id="api-token" type="password" placeholder="Optional token for protected APIs">
+      </div>
+      <div class="token-row">
+        <label for="upload-file">Upload File</label>
+        <input id="upload-file" type="file" accept=".json,.csv">
+        <button id="upload-analyze" type="button">Upload & Analyze</button>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="panel input-panel">
+        <div class="panel-header">
+          <h2>Case Input</h2>
+          <button id="load-sample" type="button">Load DNS Sample</button>
+        </div>
+        <textarea id="payload" spellcheck="false"></textarea>
+        <div class="actions">
+          <button id="analyze" type="button">Analyze Threat</button>
+          <span id="status" class="status">Ready</span>
+        </div>
+      </div>
+
+      <div class="panel output-panel">
+        <div class="panel-header">
+          <h2>Analysis Result</h2>
+          <div class="button-row">
+            <button id="download-report" type="button">Markdown</button>
+            <button id="download-pdf" type="button">PDF</button>
+          </div>
+        </div>
+        <pre id="result">Run an analysis to see structured output here.</pre>
+      </div>
+    </section>
+
+    <section class="history panel">
+      <div class="panel-header">
+        <h2>Saved Cases</h2>
+        <button id="refresh-history" type="button">Refresh</button>
+      </div>
+      <div id="history" class="history-list"></div>
+    </section>
+
+    <section class="workspace comments-workspace">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Analyst Comments</h2>
+        </div>
+        <div id="comments" class="history-list"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Add Comment</h2>
+        </div>
+        <div class="comment-form">
+          <textarea id="comment-body" spellcheck="true" placeholder="Add analyst notes, triage context, or follow-up observations."></textarea>
+          <div class="actions">
+            <button id="save-comment" type="button">Save Comment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

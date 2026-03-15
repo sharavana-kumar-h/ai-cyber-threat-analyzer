@@ -1,0 +1,23 @@
+{
+  "case_id": "case-001",
+  "organization": "Example Financial Services",
+  "analyst_notes": "EDR flagged repeated outbound DNS lookups from a finance workstation outside normal business tooling.",
+  "threat_description": "A workstation is making frequent DNS requests to unusual subdomains with long encoded-looking labels, suggesting possible beaconing or DNS tunneling.",
+  "network_events": [
+    {
+      "timestamp": "2026-03-15T09:14:00Z",
+      "source_ip": "10.20.4.55",
+      "destination_ip": "8.8.8.8",
+      "destination_domain": "a9ff3k2d9a.example-cdn-sync.net",
+      "protocol": "DNS",
+      "destination_port": 53,
+      "action": "allowed",
+      "bytes_sent": 412,
+      "bytes_received": 188,
+      "user": "fgarcia",
+      "process_name": "powershell.exe",
+      "event_description": "Repeated DNS queries at 30-second intervals to rare domain.",
+      "raw_log": "src=10.20.4.55 dst=8.8.8.8 proto=DNS qname=a9ff3k2d9a.example-cdn-sync.net process=powershell.exe"
+    }
+  ]
+}

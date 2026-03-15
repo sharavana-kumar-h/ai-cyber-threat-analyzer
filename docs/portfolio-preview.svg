@@ -1,0 +1,46 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F4EBDD"/>
+  <rect x="36" y="34" width="1208" height="652" rx="28" fill="#FFF9F1" stroke="#D7C7AF" stroke-width="2"/>
+  <circle cx="78" cy="74" r="8" fill="#C56B3A"/>
+  <circle cx="106" cy="74" r="8" fill="#D5A54B"/>
+  <circle cx="134" cy="74" r="8" fill="#6D8A6C"/>
+  <text x="74" y="126" fill="#1C262B" font-family="Georgia, serif" font-size="44" font-weight="700">AI Cybersecurity Threat Analyzer</text>
+  <text x="74" y="160" fill="#6A737B" font-family="Georgia, serif" font-size="22">Multi-agent triage, analyst accounts, Postgres persistence, reports, and admin controls</text>
+
+  <rect x="74" y="210" width="404" height="392" rx="24" fill="#FFF5E8" stroke="#E4D4BD"/>
+  <text x="98" y="252" fill="#7A3415" font-family="Georgia, serif" font-size="28" font-weight="700">Case Input</text>
+  <rect x="98" y="276" width="356" height="238" rx="18" fill="#FFFDF8" stroke="#E4D4BD"/>
+  <text x="118" y="314" fill="#364149" font-family="'Courier New', monospace" font-size="18">{</text>
+  <text x="118" y="344" fill="#364149" font-family="'Courier New', monospace" font-size="18">  "case_id": "case-001",</text>
+  <text x="118" y="374" fill="#364149" font-family="'Courier New', monospace" font-size="18">  "threat_description": "Repeated DNS</text>
+  <text x="118" y="404" fill="#364149" font-family="'Courier New', monospace" font-size="18">  lookups to unusual subdomains...",</text>
+  <text x="118" y="434" fill="#364149" font-family="'Courier New', monospace" font-size="18">  "network_events": [ ... ]</text>
+  <text x="118" y="464" fill="#364149" font-family="'Courier New', monospace" font-size="18">}</text>
+  <rect x="98" y="534" width="168" height="44" rx="22" fill="#A64A1F"/>
+  <text x="135" y="562" fill="#FFF9F1" font-family="Georgia, serif" font-size="22" font-weight="700">Analyze</text>
+  <text x="292" y="562" fill="#6A737B" font-family="Georgia, serif" font-size="20">Ready for analyst review</text>
+
+  <rect x="512" y="210" width="332" height="392" rx="24" fill="#FFF5E8" stroke="#E4D4BD"/>
+  <text x="536" y="252" fill="#7A3415" font-family="Georgia, serif" font-size="28" font-weight="700">Structured Output</text>
+  <rect x="536" y="276" width="284" height="304" rx="18" fill="#FFFDF8" stroke="#E4D4BD"/>
+  <text x="558" y="318" fill="#1C262B" font-family="Georgia, serif" font-size="24" font-weight="700">Threat Type</text>
+  <text x="558" y="348" fill="#364149" font-family="Georgia, serif" font-size="22">command_and_control</text>
+  <text x="558" y="394" fill="#1C262B" font-family="Georgia, serif" font-size="24" font-weight="700">Risk Score</text>
+  <text x="558" y="424" fill="#364149" font-family="Georgia, serif" font-size="22">8.1 / 10</text>
+  <text x="558" y="470" fill="#1C262B" font-family="Georgia, serif" font-size="24" font-weight="700">Confidence</text>
+  <text x="558" y="500" fill="#364149" font-family="Georgia, serif" font-size="22">0.833 overall</text>
+  <text x="558" y="546" fill="#1C262B" font-family="Georgia, serif" font-size="24" font-weight="700">Exports</text>
+  <text x="558" y="576" fill="#364149" font-family="Georgia, serif" font-size="22">Markdown + PDF</text>
+
+  <rect x="878" y="210" width="328" height="186" rx="24" fill="#FFF5E8" stroke="#E4D4BD"/>
+  <text x="902" y="252" fill="#7A3415" font-family="Georgia, serif" font-size="28" font-weight="700">Analyst Workflow</text>
+  <text x="902" y="296" fill="#364149" font-family="Georgia, serif" font-size="22">• JWT analyst login</text>
+  <text x="902" y="328" fill="#364149" font-family="Georgia, serif" font-size="22">• Case comments &amp; history</text>
+  <text x="902" y="360" fill="#364149" font-family="Georgia, serif" font-size="22">• Admin role management</text>
+
+  <rect x="878" y="416" width="328" height="186" rx="24" fill="#FFF5E8" stroke="#E4D4BD"/>
+  <text x="902" y="458" fill="#7A3415" font-family="Georgia, serif" font-size="28" font-weight="700">Deployment</text>
+  <text x="902" y="502" fill="#364149" font-family="Georgia, serif" font-size="22">• FastAPI + React</text>
+  <text x="902" y="534" fill="#364149" font-family="Georgia, serif" font-size="22">• Docker Compose + Postgres</text>
+  <text x="902" y="566" fill="#364149" font-family="Georgia, serif" font-size="22">• Render blueprint + CI/CD</text>
+</svg>
